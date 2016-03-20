@@ -5,7 +5,7 @@
 * [Commands](Format#commands)
 
 ### [Command overview](Commands)
-* [01](commands#01) - move to, extrude and fan speed
+* [01](commands#01) - move to, extrude and fan 2 speed
 * [02](commands#02) - set speed
 * [03](commands#03) - ??
 * [04](commands#04) - set position
