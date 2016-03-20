@@ -1,2 +1,2 @@
 Welcome to the Z-CodeReverseEngineering wiki!
-* [[Z-Code Documentation|zCodeDocumentation]]
+* [[Z-Code Documentation|Z Code Documentation]]
