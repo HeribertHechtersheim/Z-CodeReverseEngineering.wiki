@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [Z-Code Documentation](Z Code Documentation) ▸ **File Format**
 
-A z.code file consists of a head, which contains all the information the printer displays in the print menu (time, material...) followed by a list of commands the printer will execute during printing.
+A .zcode file consists of a head, which contains all the information the printer displays in the print menu (time, material...) followed by a list of commands the printer will execute during printing.
 
 ### Head
 
