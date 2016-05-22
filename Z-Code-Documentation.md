@@ -14,9 +14,9 @@
 * [07](commands#07) - ??
 * [08](commands#08) - nozzle temperature
 * [09](commands#09) - ?
-* [0a](commands#0A) - ?
-* [0b](commands#0B) - progress in percent
-* [0c](commands#0C) - ??
-* [0d](commands#0D) - ??
-* [0e](commands#0E) - bed temperature
-* [0f](commands#0F) - pause
+* [0A](commands#0a) - ?
+* [0B](commands#0b) - progress in percent
+* [0C](commands#0c) - ??
+* [0D](commands#0d) - ??
+* [0E](commands#0e) - bed temperature
+* [0F](commands#0f) - pause
