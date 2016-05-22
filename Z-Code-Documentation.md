@@ -19,4 +19,4 @@
 * [0C](commands#0C) - ??
 * [0D](commands#0D) - ??
 * [0E](commands#0E) - bed temperature
-* [0F](commands#0F) - ??
+* [0F](commands#0F) - pause
