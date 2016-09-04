@@ -1,10 +1,10 @@
 > [Wiki](Home) ▸ [Z-Code Documentation](Z Code Documentation) ▸ **File Format**
 
-A .zcode file consists of a head, which contains all the information the printer displays in the print menu (time, material...) followed by a list of commands the printer will execute during printing.
+A .zcode file consists of a header, which contains all the information the printer displays in the print menu (time, material...) followed by a list of commands the printer will execute during printing.
 
-### Head
+### Header
 
-The head is block of 128 bytes at the beginning of the file. The first 16 bytes contain the ascii characters of "ZCode" followed by zeros:  
+The header is block of 128 bytes at the beginning of the file. The first 16 bytes contain the ascii characters of "ZCode" followed by zeros:  
 `5A 43 6F 64 65 00 00 00 00 00 00 00 00 00 00 00`
 
 | Offset (Hex)   | Type          | Content  |
