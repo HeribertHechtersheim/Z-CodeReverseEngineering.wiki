@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **Z-Code Documentation**
 
 ### [File Format](Format)
-* [Head](Format#head)
+* [Header](Format#header)
 * [Commands](Format#commands)
 
 ### [Command overview](Commands)
