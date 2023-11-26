@@ -131,7 +131,7 @@ move 10cm (~65,536) on the x- and y-axis and extrude:
 | ------------- | ------------- | ----- |
 | temperature | int32_t | bed target temperature in °C |
 
-#0F
+# 0F
 
 *pause*
 
