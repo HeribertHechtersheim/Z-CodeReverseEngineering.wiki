@@ -121,7 +121,7 @@ move 10cm (~65,536) on the x- and y-axis and extrude:
 
 *??*
     
-#0E
+# 0E
 
 *bed temperature*
 
